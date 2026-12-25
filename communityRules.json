@@ -1,6 +1,27 @@
 {
     "timestamp": 1789239946,
     "rules": {
+                "epona.eponadynasticrise": {
+            "loadBefore": {
+                "misstalls.aliailerace": {
+                    "name": [
+                        "Aliaile Race"
+                    ],
+                    "comment": [
+                        "With Anomaly, Aliaile Race and Yuran race active, loading Epona Dynastic Rise between the two races causes duplicate damage multiplier config errors. Loading Epona before both resolves the issue. Tested on RimWorld 1.7.5041."
+                    ]
+                },
+                "rooandgloomy.yuranracemod": {
+                    "name": [
+                        "Yuran race"
+                    ],
+                    "comment": [
+                        "With Anomaly, Aliaile Race and Yuran race active, loading Epona Dynastic Rise between the two races causes duplicate damage multiplier config errors. Loading Epona before both resolves the issue. Tested on RimWorld 1.7.5041."
+                    ]
+                }
+            }
+        },
+
         "3tes.cgtwaa": {
             "loadAfter": {
                 "gt.sam.glittertech": {
